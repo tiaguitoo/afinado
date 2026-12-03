@@ -1,0 +1,7 @@
+Coloque aqui as fotografias e depois corra:  php artisan db:seed
+
+Nome do ficheiro (jpg, jpeg, png ou webp):
+  1) uma foto por instrumento:  marca-modelo.jpg   ex.: yamaha-c40.jpg, fender-player-stratocaster.jpg
+  2) ou uma foto por categoria (serve para todos os instrumentos dessa categoria):
+     guitarras-e-baixos.jpg, teclas-e-pianos.jpg, bateria-e-percussao.jpg, sopros.jpg, cordas-e-ukuleles.jpg
+A foto do instrumento tem prioridade sobre a da categoria.
